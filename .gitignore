@@ -3,11 +3,12 @@ venv/
 __pycache__/
 *.py[cod]
 
-# Data and models
+# Data and Models
 **/animals10/
 **/*.pth
 **/*.bin
 **/results/
+*.csv
 
-# Other
+# Mac junk
 .DS_Store
