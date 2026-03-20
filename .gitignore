@@ -1,0 +1,13 @@
+# Python stuff
+venv/
+__pycache__/
+*.py[cod]
+
+# Data and models
+**/animals10/
+**/*.pth
+**/*.bin
+**/results/
+
+# Other
+.DS_Store
